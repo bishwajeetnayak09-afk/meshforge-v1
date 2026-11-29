@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">MeshForge</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_pipeline">CV Pipeline</string>
+    <string name="nav_web_builder">Web Builder</string>
+    <string name="nav_projects">Projects</string>
+
+    <string name="studio_title">2D to 3D Studio</string>
+    <string name="studio_subtitle">Computer Vision Reconstruction</string>
+    <string name="action_pick_photo">Pick 2D Photo</string>
+    <string name="action_forge_3d">Forge 3D Asset</string>
+    <string name="action_save_project">Save Project</string>
+    <string name="action_open_pipeline">CV Breakdown</string>
+    <string name="action_open_web_builder">Build Website</string>
+
+    <string name="ai_notice_title">Sample AI Synthesis Active</string>
+    <string name="ai_notice_body">AI semantic analysis and copy are currently sample responses. Enable Firebase in AI Studio to connect live Gemini AI Logic.</string>
+
+    <string name="pipeline_title">How It Works</string>
+    <string name="pipeline_subtitle">6-Stage Computer Vision Pipeline</string>
+
+    <string name="web_builder_title">Prototype Studio</string>
+    <string name="web_builder_subtitle">Integrated Web Design Tools</string>
+    <string name="action_copy_html">Copy HTML</string>
+    <string name="action_share_html">Share Code</string>
+
+    <string name="projects_title">Saved Forges</string>
+    <string name="projects_subtitle">Local 3D Assets &amp; Web Prototypes</string>
+</resources>

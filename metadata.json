@@ -1,0 +1,6 @@
+{
+  "name": "MeshForge",
+  "description": "AI computer vision studio that transforms 2D photos into interactive 3D models with a visual pipeline breakdown and integrated website prototype designer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
